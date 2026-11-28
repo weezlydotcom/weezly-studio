@@ -47,6 +47,10 @@ This repository holds the app's public page, screenshots and issue tracker. **Th
 - **Cut, delete and change the speed** of clips, without altering the original recording
 - **Export** to MP4 (H.264 or HEVC), ProRes or GIF
 
+## An alternative to
+
+If you are looking for a free alternative to **Screen Studio**, **Loom**, **Cap**, **Tella**, **ScreenFlow** or **Camtasia**, Weezly Studio records and edits on your Mac, with no account and nothing to pay.
+
 ## Download
 
 **[Download Weezly Studio](https://weezly.studio/download?from=github)** (opens a disk image; drag the app to Applications).
@@ -69,4 +73,4 @@ Weezly Studio is made by [Weezly](https://weezly.com) (Easynote AB, Sweden). It 
 
 ---
 
-© 2026 Easynote AB. Weezly Studio is free to use; the app and the images in this repository are not open source. Screen Studio is a product of its own makers and is not affiliated with Weezly.
+© 2026 Easynote AB. Weezly Studio is free to use; the app and the images in this repository are not open source. Screen Studio, Loom, Cap, Tella, ScreenFlow and Camtasia belong to their own makers; Weezly Studio is not affiliated with any of them.
